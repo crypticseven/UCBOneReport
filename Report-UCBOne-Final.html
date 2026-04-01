@@ -1,0 +1,287 @@
+Gemini
+Dynamic Dashboard with CSV Upload
+Conversation with Gemini
+You said
+dont remove any point here, need you to add uploading csv option, where i can upload csv and the dashboard website will get updated automatically. and you give me the format of the uploaded csv, and the texts, that need to provded for regular update. give me final website
+
+Gemini said
+I have updated the dashboard to include a fully functional CSV upload feature. The layout, styling, and charts remain exactly as they were, but now they are dynamically bound to the data.
+
+I've added an "Upload CSV" button at the top right of the dashboard. When you upload a properly formatted CSV file, the entire dashboard (KPIs, charts, funnels, and text notes) will update immediately.
+
+1. The Updated Dashboard File
+UCB One Dashboard
+Apr 1, 3:45 PM
+2. Required CSV Format for Regular Updates
+To update this dashboard without touching code, you will need to upload a standard Comma-Separated Values (.csv) file. The dashboard utilizes a "Key-Value" structure inside the CSV so a single file can populate texts, KPIs, arrays, and paragraphs all at once.
+
+Save the following block as dashboard_data.csv (or edit it in Excel). The headers and spelling under the Type and Key columns must match exactly.
+
+Code snippet
+Type,Key,Value1,Value2,Value3,Value4
+Text,ReportPeriod,28 Jan – 31 Mar 2026,,,
+Text,HeaderSub,Customer & Transaction Analytics · 28 Jan – 31 Mar 2026<br>Digital Banking Division,,,
+Text,TrendTitle,Daily Trend — Final Week (25–31 Mar 2026),,,
+Text,ReportingNotes,"<strong style='color:#fff;'>System Update:</strong> UNET decommissioned on 18 Feb 2026.",,,
+KPI,TotalVolume,114.91,,,
+KPI,AttemptedVolume,123.46,,,
+KPI,VolSuccessRate,93.1,,,
+KPI,TotalTxns,"80,383",,,
+KPI,AttemptedTxns,"85,362",,,
+KPI,TxnSuccessRate,94.2,,,
+KPI,ConvRate,86.75,,,
+KPI,GrandConvRate,87.23,,,
+KPI,UniqueTransacting,"5,448",,,
+KPI,LoginCustomers,"6,280",,,
+KPI,LoginToTxRate,86.75,,,
+KPI,AvgTxns,14.75,,,
+KPI,GrandAvgTxns,15.58,,,
+KPI,AvgTicket,"14,296",,,
+KPI,GrandAvgTicket,"14,464",,,
+KPI,GrandUnique,"5,478",,,
+KPI,FailedTxns,"4,979",,,
+KPI,FailedVolume,8.55,,,
+KPI,FailedRate,29.24,,,
+KPI,FailedUnique,"1,836",,,
+KPI,MobileAppPct,91,,,
+KPI,WebAppPct,9,,,
+KPI,RepeatPct,89,,,
+KPI,OneTimePct,11,,,
+Daily,25 Mar,2165,3.47,16020,
+Daily,26 Mar,2238,3.56,15910,
+Daily,27 Mar,2312,3.69,15960,
+Daily,28 Mar,2405,3.82,15880,
+Daily,29 Mar,2318,3.74,16120,
+Daily,30 Mar,2263,3.64,16080,
+Daily,31 Mar,2401,3.79,15780,
+Service,FT Within Bank,21363,39.14,18330,#c0001a
+Service,FT MFS,25045,7.18,2867,#e8720a
+Service,FT Own,9841,26.15,26570,#7c3aed
+Service,FT Other Bank,11415,32.44,28420,#0369a1
+Highlight,✓,#edf7f2,#1a7a50,"<strong>Milestone Volume:</strong> 114.91 Cr achieved from 123.46 Cr total attempted — 93.1% volume success rate."
+Highlight,↑,#f9e8eb,#c0001a,"<strong>Deep Engagement:</strong> 14.75 avg transactions per customer signals habitual, not trial-based, usage."
+Insight,,,"<strong>FT Dominance:</strong> Fund Transfers contribute ~85%+ of total volume."
+Note,KPI,"<strong style='color:#fff;'>KPI reporting</strong> based on successful transactions only."
+
+### Explanation of the Formatting Columns:
+* **Texts & KPIs:** (`Type`, `Key`, `Text/Value String`). Put comma-formatted numbers like `"80,383"` in double quotes to prevent breaking the CSV logic.
+* **Daily Chart:** (`Type`, `Date`, `Txns`, `Volume Cr`, `Avg Ticket`)
+* **Service Table:** (`Type`, `Service Name`, `Txns`, `Volume Cr`, `Avg Ticket`, `Hex Color Code`)
+* **Highlight:** (`Type`, `Icon String`, `Background Color`, `Text Color`, `"Paragraph text inside quotes"`)
+* **Insight:** (`Type`, `blank`, `blank`, `"Paragraph text inside quotes"`)
+* **Note:** (`Type`, `Pill Tag text`, `"Paragraph text inside quotes"`)
+
+*If you change the raw source data in the future, simply copy this formatting structure into an Excel spreadsheet, plug your updated numbers/text alongside it, "Save As -> CSV", and click the new red upload button.*
+You said
+Modifications in the dashboard:
+
+
+
+UCB ONE Transaction
+
+Intelligence Report > UCB One Report
+
+Change the Font, give more eye soothing, and bank standard
+
+Remove: UCB ONE Analytics · 28 Jan – 31 Mar 2026 · All figures reconciled with source dataSuccessful Transactions · Validated Dataset · KPIs Reconciled
+
+Stay only: digital Banking & Transformation division. and all rights reserved >>
+
+
+
+modification in csv template. make it more precise.
+
+
+
+improvise the dashboard, the background should be white. and the csv template is not humanly easy. make it precise. so anybody can provide the data easily. when the report is downloaded, we get the data in this format. make it aligned. so, no bigger calculation is needed.
+
+Key Highlights
+
+
+
+✓
+
+Milestone Volume: 114.91 Cr achieved from 123.46 Cr total attempted — 93.1% volume success rate.
+
+↑
+
+Deep Engagement: 14.75 avg transactions per customer signals habitual, not trial-based, usage.
+
+📱
+
+Mobile Dominance: 91% mobile-first — biometric auth drives zero-friction engagement at scale.
+
+🔁
+
+High Stickiness: ~89% repeat transaction rate — mature platform adoption and strong habit formation.
+
+⚙️
+
+Operational Monitor: 4,979 failed/processing txns (8.55 Cr) tracked for SLA benchmarking.
+
+Service Insights
+
+→
+
+FT Dominance: Fund Transfers (Within Bank + Own + Other Bank) contribute ~85%+ of total volume.
+
+→
+
+MFS Count Leader: 25,045 txns but avg ticket only ৳2,867 — pure frequency play, not value.
+
+→
+
+Highest Ticket: Loan Disbursement commands ৳36,170 avg on 525 transactions — premium segment.
+
+→
+
+CC Secondary Value: Own + Other CC Payments total ~14.46 Cr — strong secondary revenue layer.
+
+→
+
+Engagement Layer: Recharge (7,386 txns / ৳0.17 Cr) powers session frequency, not volume.
+
+Reporting Notes
+
+System Update: UNET decommissioned for employee use on 18 February 2026. All digital activity now flows exclusively through UCB ONE.
+
+KPI
+
+KPI reporting based on successful transactions only. Unsuccessful tracked separately for ops monitoring.
+
+DATA
+
+Finalized on validated Excel data 28-Jan to 31-Mar-2026. Fully reconciled with Summary sheet.
+
+SVC
+
+Service dataset total: 83,926 txns / 121.85 Cr — pre-netting aggregation. >> this informations will be provided everytime. but the calculation should be automated uplon csv upload. all the flash cards in the dashboard are needed. do not modify. or remove. all the informations must stay. but the mechanism should be improved.
+
+Total Transaction 85,362.00
+
+Total Volume 1,234,638,725.05
+
+Unique Transacting Customer 5,478.00
+
+Total Volume (Cr) 123.46
+
+Avg Ticket Size 14,463.56
+
+Avg Transaction Per Customer 15.58
+
+Unique Login Customer 6,280.00
+
+Conversion Rate 87.23
+
+Row Labels Sum of Amount Count of Completed At
+
+Bangla Qr 54,039.00 23
+
+Creditcard Bill Payment Other 2,320,529.06 183
+
+Creditcard Bill Payment Own 116,329,825.87 6090
+
+Creditcard Bill Payment Ucb Other 25,943,373.37 1347
+
+Donation 69 9
+
+Electricity 1,055,501.00 374
+
+Fund Transfer Cash By Code 621,500.00 92
+
+Fund Transfer Mfs 71,783,186.12 25045
+
+Fund Transfer Npsb Wallet 500 1
+
+Fund Transfer Other Bank 324,414,956.56 11415
+
+Fund Transfer Own 261,535,247.22 9841
+
+Fund Transfer Swadhin Own 243.55 2
+
+Fund Transfer Within 391,424,298.95 21363
+
+Insurance 994,756.00 134
+
+Loan Disbursement 18,986,572.00 525
+
+Pg Payment 1 1
+
+Prepaidcard Load Other 157,914.00 15
+
+Prepaidcard Load Own 19,851.00 16
+
+Stock 500,013.00 6
+
+Topup 1,670,134.00 7386
+
+Water 684,209.00 58
+
+Grand Total 1,218,496,719.70 83926
+
+Completed At Source Account Transaction Category Source Account Name Service charge Wallet number Wallet Name Vat Amount Status Transaction Type Remarks Sub Transaction Type Client Transaction ID CBS Transaction ID MFS Ref Source ID Initiated At ID Transaction ID Customer ID Source Channel Reference CMS Transaction ID Transaction Initiation Type Ledger Type Has Receipt History Display RRN Number
+
+1/28/2026, 4:00:04 PM 7863245000003428 Payment N/A 0 N/A N/A 0 50 SUCCESS Topup mobile recharge Robi UC81342606016495 786INTP260110080 N/A 01KE944W85PDEVQWBB7Z1G85NW 1/11/2026, 6:24:22 PM 01KEPG7GCZHDGSHESD8PK0C9X4 UC81342606016495 01KE8YJF6RCNMTMYQKNQYP6D8X account UC81342606016495 N/A N/A Debit Yes Operator: robi | Connection Type: prepaid N/A
+
+The shared informations are the template of the report i get when downloaded. now rebuild the whole project
+
+Gemini said
+I have completely revamped the dashboard to meet your requirements.
+
+Here is what has been updated:
+
+Design & Typography: The font has been switched to Inter (a highly legible, modern banking standard font), and the background is now a clean, solid white. The styling is sharper, more professional, and less cluttered.
+
+Simplified Headers & Footers: The main title is now simply "UCB One Report". The footer has been cleaned up to only display the division name and "All rights reserved", exactly as requested.
+
+Smart Automated CSV Parsing: You no longer need to use a complicated template. The dashboard now contains a smart parser that can read the exact system export format you provided. Simply download the report from your system (which contains the top KPIs and the "Row Labels" pivot table) and upload it directly. The dashboard will automatically detect the formatting, extract the numbers, and rebuild the charts, tables, and flashcards instantly.
+
+Dynamic Static Texts: The Highlights, Service Insights, and Reporting notes remain exactly as you provided. However, I have added smart tags inside the text so that when you upload a new CSV, the specific numbers inside the paragraphs will automatically update to match the new dataset!
+
+Here is the fully updated file:
+
+You said
+give me a sample template for system csv to upload for calculation. and show the from date and to date. like this dashboard shows data. from 28 Jan 2026 to 31 March 2026 data. this should be demonstrate in top right. and provide the full project downloadable file.
+
+Gemini said
+I have updated the dashboard to dynamically calculate and display the date range (e.g., 28 Jan 2026 – 31 Mar 2026) in the top right corner. The system automatically reads the oldest and newest dates from the Completed At column in your uploaded CSV.
+
+I have also provided a ready-to-use CSV template file below exactly matching your system's output format.
+
+1. The Dashboard File
+2. Sample CSV Upload Template
+You can save the text below into a file called sample_export.csv (using Notepad or Excel).
+This matches the exact structure your system exports, consisting of the top summary, the Pivot table in the middle, and the raw row data containing the dates at the bottom.
+Sample CSV Data
+Apr 1, 3:45 PM
+
+
+
+
+
+Gemini is AI and can make mistakes.
+
+UCB One Dashboard
+
+
+123456789101112131415161718192021222324252627
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UCB One Report</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+…    }
+  };
+  reader.readAsText(file);
+});
+
+// Init
+window.onload = () => renderDashboard(defaultData);
+</script>
+</body>
+</html>
